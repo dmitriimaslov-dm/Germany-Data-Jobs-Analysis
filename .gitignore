@@ -1,1 +1,6 @@
 .venv/
+data/**
+!data/**/
+!data/**/.gitkeep
+db/*
+!db/.gitkeep
