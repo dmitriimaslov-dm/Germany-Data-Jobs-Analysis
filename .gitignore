@@ -4,3 +4,5 @@ data/**
 !data/**/.gitkeep
 db/*
 !db/.gitkeep
+__pycache__/
+.ipynb_checkpoints/
